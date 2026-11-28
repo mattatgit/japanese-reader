@@ -103,3 +103,7 @@ Sources for the sync boundary: [GitHub Pages is static](https://docs.github.com/
 ## Recognition flashcards — updated 2026-11-08
 
 Both **Vocabulary** and **Kanji reading** now show the Japanese word first, with its reading and English meaning hidden until **Show reading & meaning**. The learner recalls them mentally, reveals, then selects **Remembered** or **Again**. There is no typing field. Kanji reading restricts the deck to terms containing kanji. Existing `vocab:` and `kanji:` rating keys, saved mode preferences, lists and backup formats are preserved; prior kanji-writing ratings remain in the kanji schedule without resetting progress.
+
+## Reading topic rotation — 2026-11-29
+
+Rotate eight categories: Asahikawa daily life; Design & craft; Positive Hokkaido news; Sumo; Mountain life (backcountry snowboarding and hiking); Places to visit (onsen, national parks, cafés); Hokkaido history & culture; Gardens & plants (including Hokkaido Garden Trail). Aim for daily life about twice per ten readings, with flexible rotation of other topics. Avoid successive similar topics where possible. Vary styles between factual articles, cultural explanations, history, descriptive travel writing and practical illustrative scenarios. Verify factual content using reliable sources, preferably Japanese-language primary sources, and include source URLs in the intro where relevant. Use the existing topic field; do not change historical entries or the data schema. Keep reminder and review cadence unchanged.
