@@ -7626,5 +7626,205 @@
   "窓辺に置く棚": [
     "まどべにおくたな",
     "shelf placed by a window"
+  ],
+  "雪の降る": [
+    "ゆきのふる",
+    "snowy"
+  ],
+  "休日": [
+    "きゅうじつ",
+    "day off"
+  ],
+  "少し離れた": [
+    "すこしはなれた",
+    "a little way away"
+  ],
+  "出かける": [
+    "でかける",
+    "go out"
+  ],
+  "宿泊": [
+    "しゅくはく",
+    "overnight stay"
+  ],
+  "日帰り入浴": [
+    "ひがえりにゅうよく",
+    "day-use bathing"
+  ],
+  "施設": [
+    "しせつ",
+    "facility"
+  ],
+  "選んだ": [
+    "えらんだ",
+    "chose"
+  ],
+  "営業時間": [
+    "えいぎょうじかん",
+    "opening hours"
+  ],
+  "午後": [
+    "ごご",
+    "afternoon"
+  ],
+  "清掃": [
+    "せいそう",
+    "cleaning"
+  ],
+  "一時的に": [
+    "いちじてきに",
+    "temporarily"
+  ],
+  "入浴": [
+    "にゅうよく",
+    "bathing"
+  ],
+  "分かり": [
+    "わかり",
+    "found out"
+  ],
+  "早めた": [
+    "はやめた",
+    "moved earlier"
+  ],
+  "受付": [
+    "うけつけ",
+    "reception desk"
+  ],
+  "入浴料": [
+    "にゅうよくりょう",
+    "bathing fee"
+  ],
+  "貸し出し": [
+    "かしだし",
+    "rental or lending"
+  ],
+  "含まれている": [
+    "ふくまれている",
+    "is included"
+  ],
+  "脱衣所": [
+    "だついじょ",
+    "changing room"
+  ],
+  "貴重品": [
+    "きちょうひん",
+    "valuables"
+  ],
+  "預ける": [
+    "あずける",
+    "leave for safekeeping"
+  ],
+  "浴室": [
+    "よくしつ",
+    "bathing room"
+  ],
+  "内湯": [
+    "うちゆ",
+    "indoor bath"
+  ],
+  "露天風呂": [
+    "ろてんぶろ",
+    "open-air bath"
+  ],
+  "向こう": [
+    "むこう",
+    "beyond"
+  ],
+  "雪をかぶった": [
+    "ゆきをかぶった",
+    "covered in snow"
+  ],
+  "木々": [
+    "きぎ",
+    "trees"
+  ],
+  "見えた": [
+    "みえた",
+    "could see"
+  ],
+  "全く": [
+    "まったく",
+    "completely"
+  ],
+  "違っていた": [
+    "ちがっていた",
+    "was different"
+  ],
+  "葉を落とした": [
+    "はをおとした",
+    "had shed their leaves"
+  ],
+  "木々の間": [
+    "きぎのあいだ",
+    "between the trees"
+  ],
+  "湯気": [
+    "ゆげ",
+    "steam"
+  ],
+  "消えていく": [
+    "きえていく",
+    "gradually disappear"
+  ],
+  "特別": [
+    "とくべつ",
+    "special"
+  ],
+  "見に来た": [
+    "みにきた",
+    "came to see"
+  ],
+  "気にも留めない": [
+    "きにもとめない",
+    "pay no attention to"
+  ],
+  "入浴後": [
+    "にゅうよくご",
+    "after bathing"
+  ],
+  "休憩室": [
+    "きゅうけいしつ",
+    "rest room or lounge"
+  ],
+  "お茶": [
+    "おちゃ",
+    "tea"
+  ],
+  "飲みながら": [
+    "のみながら",
+    "while drinking"
+  ],
+  "日が暮れる": [
+    "ひがくれる",
+    "get dark"
+  ],
+  "戻れる": [
+    "もどれる",
+    "can return"
+  ],
+  "今回": [
+    "こんかい",
+    "this time"
+  ],
+  "寄り道": [
+    "よりみち",
+    "detour or stop along the way"
+  ],
+  "観光地": [
+    "かんこうち",
+    "tourist destination"
+  ],
+  "巡る": [
+    "めぐる",
+    "tour or visit several places"
+  ],
+  "旅": [
+    "たび",
+    "trip"
+  ],
+  "楽しめる": [
+    "たのしめる",
+    "can enjoy"
   ]
 }
